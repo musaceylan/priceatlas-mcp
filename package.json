@@ -1,0 +1,24 @@
+{
+  "name": "priceatlas-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for PriceAtlas — query global food prices, search products, compare costs across 27 countries",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["mcp", "model-context-protocol", "food-prices", "price-tracking", "open-food-facts"],
+  "author": "Musa Ceylan",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}
